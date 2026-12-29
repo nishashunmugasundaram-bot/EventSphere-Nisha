@@ -1,25 +1,21 @@
-/* ===== General Styling ===== */
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-html {
+html 
+{
     scroll-behavior: smooth;
 }
-
-body {
+body
+{
     font-family: Arial, sans-serif;
     background-color: #f5f6fa;
     color: #222;
     line-height: 1.6;
 }
-
-/* ===== Navigation Bar ===== */
-
-.navbar {
+.navbar 
+{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -27,32 +23,30 @@ body {
     background-color: #17172f;
     color: white;
 }
-
-.logo {
+.logo 
+{
     font-size: 26px;
     color: #a78bfa;
 }
-
-.nav-links {
+.nav-links 
+{
     display: flex;
     list-style: none;
     gap: 30px;
 }
-
-.nav-links a {
+.nav-links a 
+{
     text-decoration: none;
     color: white;
     font-weight: bold;
     transition: 0.3s;
 }
-
-.nav-links a:hover {
+.nav-links a:hover 
+{
     color: #a78bfa;
 }
-
-/* ===== Hero Section ===== */
-
-.hero {
+.hero 
+{
     min-height: 450px;
     display: flex;
     align-items: center;
@@ -60,27 +54,24 @@ body {
     text-align: center;
     padding: 60px 20px;
     color: white;
-    background: linear-gradient(135deg,
-            #17172f,
-            #49318b,
-            #805ad5);
+    background: linear-gradient(135deg, #17172f,#49318b,#805ad5);
 }
-
-.hero-content {
+.hero-content 
+{
     max-width: 700px;
 }
-
-.hero h2 {
+.hero h2 
+{
     font-size: 45px;
     margin-bottom: 20px;
 }
-
-.hero p {
+.hero p
+{
     font-size: 18px;
     margin-bottom: 30px;
 }
-
-.btn {
+.btn 
+{
     display: inline-block;
     background-color: #a78bfa;
     color: #17172f;
@@ -90,36 +81,32 @@ body {
     font-weight: bold;
     transition: 0.3s;
 }
-
-.btn:hover {
+.btn:hover 
+{
     background-color: white;
 }
-
-/* ===== Events Section ===== */
-
-.events-section {
+.events-section
+{
     padding: 70px 8%;
 }
-
 .events-section h2,
 .about-section h2,
-.registration-section h2 {
+.registration-section h2
+{
     text-align: center;
     font-size: 32px;
     margin-bottom: 35px;
 }
-
-/* ===== Search and Filter ===== */
-
-.event-controls {
+.event-controls 
+{
     display: flex;
     justify-content: center;
     gap: 15px;
     margin-bottom: 35px;
 }
-
 .event-controls input,
-.event-controls select {
+.event-controls select
+{
     padding: 13px;
     width: 250px;
     border: 1px solid #ccc;
@@ -127,71 +114,69 @@ body {
     font-size: 15px;
     outline: none;
 }
-
 .event-controls input:focus,
-.event-controls select:focus {
+.event-controls select:focus 
+{
     border-color: #805ad5;
 }
-
-/* ===== Event Cards ===== */
-
-.event-container {
+.event-container 
+{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
-
-.event-card {
+.event-card 
+{
     background-color: white;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s;
 }
-
-.event-card:hover {
+.event-card:hover
+{
     transform: translateY(-6px);
 }
-
-.event-image {
+.event-image 
+{
     height: 180px;
     background-size: cover;
     background-position: center;
 }
-
-.music-image {
+.music-image 
+{
     background-image: linear-gradient(135deg, #f093fb, #f5576c);
 }
-
-.tech-image {
+.tech-image
+{
     background-image: linear-gradient(135deg, #4facfe, #00f2fe);
 }
-
-.sports-image {
+.sports-image 
+{
     background-image: linear-gradient(135deg, #43e97b, #38f9d7);
 }
-
-.workshop-image {
+.workshop-image
+{
     background-image: linear-gradient(135deg, #fa709a, #fee140);
 }
-
-.event-info {
+.event-info
+{
     padding: 20px;
 }
-
-.event-info h3 {
+.event-info h3
+{
     font-size: 20px;
     margin-bottom: 12px;
     color: #29204d;
 }
-
-.event-info p {
+.event-info p 
+{
     margin-bottom: 8px;
     color: #666;
     font-size: 14px;
 }
-
-.details-btn {
+.details-btn
+{
     margin-top: 12px;
     padding: 10px 18px;
     background-color: #6542b8;
@@ -200,59 +185,55 @@ body {
     border-radius: 5px;
     cursor: pointer;
 }
-
-.details-btn:hover {
+.details-btn:hover 
+{
     background-color: #49318b;
 }
-
-#emptyMessage {
+#emptyMessage 
+{
     text-align: center;
     margin-top: 30px;
     color: #777;
 }
-
-/* ===== About Section ===== */
-
-.about-section {
+.about-section 
+{
     padding: 70px 10%;
     text-align: center;
     background-color: #ece8f8;
 }
-
-.about-section p {
+.about-section p 
+{
     max-width: 750px;
     margin: auto;
     color: #555;
 }
-
-/* ===== Registration Section ===== */
-
-.registration-section {
+.registration-section 
+{
     padding: 70px 20px;
     text-align: center;
 }
-
-#registrationForm {
+#registrationForm 
+{
     max-width: 450px;
     margin: auto;
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
-
-#registrationForm input {
+#registrationForm input
+{
     padding: 14px;
     border: 1px solid #ccc;
     border-radius: 6px;
     font-size: 15px;
 }
-
-#registrationForm input:focus {
+#registrationForm input:focus 
+{
     outline: none;
     border-color: #805ad5;
 }
-
-#registrationForm button {
+#registrationForm button
+{
     padding: 14px;
     background-color: #6542b8;
     color: white;
@@ -261,68 +242,61 @@ body {
     font-size: 16px;
     cursor: pointer;
 }
-
 #registrationForm button:hover {
     background-color: #49318b;
 }
-
-#formMessage {
+#formMessage 
+{
     margin-top: 15px;
 }
-
-/* ===== Footer ===== */
-
-footer {
+footer 
+{
     background-color: #17172f;
     color: white;
     text-align: center;
     padding: 30px 20px;
 }
-
-footer h3 {
+footer h3
+{
     color: #a78bfa;
     margin-bottom: 10px;
 }
-
-/* ===== Responsive Design ===== */
-
-@media (max-width: 900px) {
-
-    .event-container {
+@media (max-width: 900px) 
+{
+    .event-container 
+    {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
-
-@media (max-width: 600px) {
-
-    .navbar {
+@media (max-width: 600px) 
+{
+     .navbar 
+    {
         flex-direction: column;
         gap: 15px;
     }
-
-    .nav-links {
+    .nav-links
+    {
         gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
     }
-
-    .hero h2 {
+    .hero h2
+    {
         font-size: 32px;
     }
-
-    .event-container {
+    .event-container 
+    {
         grid-template-columns: 1fr;
     }
-
-    .event-controls {
+    .event-controls 
+    {
         flex-direction: column;
         align-items: stretch;
     }
-
     .event-controls input,
-    .event-controls select {
+    .event-controls select 
+    {
         width: 100%;
     }
-
 }
