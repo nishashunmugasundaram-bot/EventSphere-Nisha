@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,7 +6,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <!-- Navigation Bar -->
     <header>
         <nav class="navbar">
             <h1 class="logo">EventSphere</h1>
@@ -19,30 +17,20 @@
             </ul>
         </nav>
     </header>
- <!-- Homepage Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
             <h2>Discover Amazing Events</h2>
-
             <p>
                 Explore exciting events, connect with people
                 and create unforgettable memories.
             </p>
-
             <a href="#events" class="btn">Explore Events</a>
         </div>
     </section>
-
-    <!-- Featured Events -->
     <section id="events" class="events-section">
-
         <h2>Upcoming Events</h2>
-
-        <!-- Search and Filter -->
         <div class="event-controls">
-
-            <input type="text" id="searchInput" placeholder="Search events...">
-
+          <input type="text" id="searchInput" placeholder="Search events...">
             <select id="categoryFilter">
                 <option value="all">All Categories</option>
                 <option value="music">Music</option>
@@ -50,115 +38,81 @@
                 <option value="sports">Sports</option>
                 <option value="workshop">Workshop</option>
             </select>
-
-        </div>
-
-        <!-- Event Cards -->
+          </div>
         <div class="event-container" id="eventContainer">
-
             <article class="event-card">
                 <div class="event-image music-image"></div>
-
                 <div class="event-info">
                     <h3>Music Festival 2026</h3>
                     <p>Category: Music</p>
                     <p>Date: January 15, 2027</p>
                     <p>Venue: Chennai</p>
-
                     <button class="details-btn">
                         View Details
                     </button>
                 </div>
             </article>
-
-            <article class="event-card">
+             <article class="event-card">
                 <div class="event-image tech-image"></div>
-
                 <div class="event-info">
                     <h3>Tech Innovation Summit</h3>
                     <p>Category: Technology</p>
                     <p>Date: January 20, 2027</p>
                     <p>Venue: Bengaluru</p>
-
                     <button class="details-btn">
                         View Details
                     </button>
                 </div>
             </article>
-
-            <article class="event-card">
+         <article class="event-card">
                 <div class="event-image sports-image"></div>
-
                 <div class="event-info">
                     <h3>Sports Championship</h3>
                     <p>Category: Sports</p>
                     <p>Date: February 5, 2027</p>
                     <p>Venue: Coimbatore</p>
-
                     <button class="details-btn">
                         View Details
                     </button>
                 </div>
             </article>
-
             <article class="event-card">
                 <div class="event-image workshop-image"></div>
-
                 <div class="event-info">
                     <h3>Web Development Workshop</h3>
                     <p>Category: Workshop</p>
                     <p>Date: February 12, 2027</p>
                     <p>Venue: Madurai</p>
-
                     <button class="details-btn">
                         View Details
                     </button>
                 </div>
             </article>
-
         </div>
-
         <p id="emptyMessage" hidden>
             No events found.
         </p>
-
     </section>
-
-    <!-- About Section -->
     <section id="about" class="about-section">
         <h2>About EventSphere</h2>
-
         <p>
             EventSphere helps people discover upcoming events,
             explore different categories and register for
             interesting experiences.
         </p>
     </section>
-
-    <!-- Registration Section -->
     <section id="registration" class="registration-section">
-
         <h2>Event Registration</h2>
-
         <form id="registrationForm">
-
             <input type="text" id="name" placeholder="Enter your name" required>
-
             <input type="email" id="email" placeholder="Enter your email" required>
-
             <input type="tel" id="phone" placeholder="Enter your phone number" required>
-
             <button type="submit">
                 Register Now
             </button>
-
-        </form>
-
-        <p id="formMessage"></p>
-
-    </section>
-
-    <!-- Footer -->
+         </form>
+     <p id="formMessage"></p>
+     </section>
     <footer id="contact">
         <h3>EventSphere</h3>
         <p>Discover. Explore. Experience.</p>
