@@ -242,7 +242,8 @@ body
     font-size: 16px;
     cursor: pointer;
 }
-#registrationForm button:hover {
+#registrationForm button:hover 
+{
     background-color: #49318b;
 }
 #formMessage 
